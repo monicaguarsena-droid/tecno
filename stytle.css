@@ -1,0 +1,317 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    
+    color: rgb(255, 255, 255);
+    line-height: 1.6;
+}
+header{
+    background-color: rgb(73, 15, 20);
+    box-shadow: 0 2PX 4PX rgba(0,0,0,0.1);
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+}
+.NAVE{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.logo{
+    color: white;
+    font-size: 16px;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 32px;
+}
+.nav-links li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3 ease;
+}
+.nav-links li a:hover{
+    color: #942020;
+}
+.hero{
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url("https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+.hero-content p{
+    font-size: 24px;
+    margin-bottom: 32px;
+}
+.hero-content h2{
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+.button{
+    padding: 16px 32px;
+    background-color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    color:rgb(33, 33, 161);
+}
+.button:hover{
+    background-color: rgb(117, 117, 219);
+}
+.catalo-section{
+    padding: 120px 5%;
+    max-width: 1200px;
+    margin: 5px;
+}
+
+.cata-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px, 1fr));
+    gap: 32px;
+}
+.catalo-cta1{
+    background:linear-gradient(135deg, rgb(60, 18, 18)0%,rgb(248, 49, 49));
+    border: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    overflow:hidden;
+    transition: transform 0.3s ease;
+    border-radius: 15px;
+    text-align: center;
+}
+.catalo-cta2{
+    background:linear-gradient(135deg, rgb(185, 129, 129)0%,rgb(44, 29, 29)) ;
+    border: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    overflow:hidden;
+    transition: transform 0.3s ease;
+    border-radius: 15px;
+    text-align: center;
+}
+.catalo-cta3{
+    background: linear-gradient(135deg, rgb(20, 124, 42)0%,rgb(44, 29, 29));
+    border: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    overflow:hidden;
+    transition: transform 0.3s ease;
+    border-radius: 15px;
+    text-align: center;
+}
+.catalo-cta4{
+    background: rgb(35, 27, 27);
+    border: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    overflow:hidden;
+    transition: transform 0.3s ease;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.catalo-cta:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.produc-section{
+    padding: 64px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: linear-gradient(135deg, rgb(49, 48, 48)0%,rgb(167, 191, 200));
+}
+.section-title{
+    text-align: center;
+    margin-bottom: 40px;
+    margin-bottom: 48px;
+    color:rgb(178, 100, 173);
+}
+.produ-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 32px;
+}
+.produ-cta{
+    background: rgb(222, 222, 222);
+    border-radius: 10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    overflow:hidden;
+    transition: transform 0.3s ease;
+
+}
+.produ-cta:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.produ-cta img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.product-content{
+    padding: 24px;
+    text-align: center;
+}
+.product-content h3{
+    color:black;
+    margin-bottom: 8px;
+    font-size: 24px;
+}
+.product-content p{
+    color:rgb(33, 31, 31);
+    margin-bottom: 16px;
+}
+.prince{
+    display: block;
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 16px;
+}
+.orden-btn{
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(19, 45, 178);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.orden-btn:hover{
+    background-color: blue;
+    padding: 12px 5%;
+}
+.promo-section{
+    background:  linear-gradient(135deg, rgb(255, 113, 165)0%,rgb(252, 252, 2));
+    padding: 85px 5%;
+    text-align: center;
+}
+.promo-section h3{
+    color: white;
+    font-size: 64px;
+    margin-bottom: 16px;
+}
+.promo-section p{
+    color: white;
+    font-size: 24px;
+}
+.button1{
+    padding: 16px 32px;
+    background-color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    color:rgb(255, 113, 165);
+}
+.button1:hover{
+    background-color: rgb(238, 192, 226);
+}
+footer{
+    background-color: #111010;
+    color: white;
+    padding: 48px 5%;
+}
+.footer-content{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 32px;
+    margin-bottom: 32px;
+}
+.footer-section h3{
+    color: rgb(77, 62, 240);
+    margin-bottom: 16px;
+    text-align: center;
+}
+.footer-section h4{
+    color: rgb(255, 255, 255);
+    margin-bottom: 16px;
+    text-align: center;
+    font-size: 24px;
+}
+.footer-section p{
+    margin-bottom: 12px;
+    text-align: center;
+    
+}
+.footer-button{
+    text-align: center;
+    padding-top: 32px;
+    border-top: 1px solid rgb(255, 113, 165);
+}
+@media(max-width:768px){
+    .nav-links{
+        gap: 1rem;
+        font-size: 0.9rem;
+    }
+    .hero-content h2{
+        font-size: 2rem;
+    }
+    .hero p {
+        font-size: 2rem;
+    }
+}
+@media(max-width:992px){
+    .catalo-section,.produc-section{
+        padding: 3rem 3%;
+    }
+
+}
+@media(max-width:768px){
+    .NAVE{
+        flex-direction: column;
+        gap: 3rem;
+        padding: 1rem;
+    }
+    .logo h1{
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    .nav-links{
+        gap: 1rem;
+        font-size: 0.9rem;
+        justify-content: center;
+    }
+    .hero{
+        min-height: 300px;
+        padding: 1.5rem;
+    }
+    .cata-grid,.produ-grid{
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    .produ-cta img{
+        height: 200px;
+    }
+    .product-content,.catalo-cta1,.catalo-cta2,.catalo-cta3,.catalo-cta4{
+        padding: 2.5rem 4%;
+    }
+    .produc-section,.catalo-section{
+        padding: 2.5rem 4%;
+    }
+    .section-title{
+        margin-bottom: 2rem;
+    }
+    footer{
+        padding: 2rem 4%;
+    }
+    .footer-content{
+        gap: 1.5rem;
+    }
+}
